@@ -10,7 +10,7 @@
     "build-web": "react-scripts build"
   },
   "dependencies": {
-    "expo": "~37.0.3",
+    "expo": "~48.0.0",
     "react": "~16.9.0",
     "react-art": "^16.13.1",
     "react-dom": "^16.13.1",
